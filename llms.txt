@@ -1,10 +1,10 @@
 # ui-text-edit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Text-field semantics for Rust GUIs: a buffer-agnostic TextBuffer, a grapheme-correct caret/selection/edit model, and an a11y-state bridge. Composes input-kit for IME. Not a code editor. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [ui-text-edit](https://docs.rs/ui-text-edit): v?, 
+- [ui-text-edit](https://docs.rs/ui-text-edit): v0.1.2, Text-field semantics for Rust GUIs: a buffer-agnostic TextBuffer, a grapheme-correct caret/selection/edit model, and an a11y-state bridge. Composes input-kit for IME. Not a code editor
 
 ## Docs
 
