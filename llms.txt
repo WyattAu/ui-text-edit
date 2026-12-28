@@ -1,0 +1,12 @@
+# ui-text-edit
+
+> Text-field semantics for Rust GUIs: a buffer-agnostic `TextBuffer`, a grapheme-correct caret/selection/edit model, and an a11y-state bridge.
+
+- [Cargo.toml](Cargo.toml)
+- [README.md](README.md)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [bridge.rs](src/bridge.rs)
+- [buffer.rs](src/buffer.rs)
+- [compose.rs](src/compose.rs)
+- [field.rs](src/field.rs)
+- [lib.rs](src/lib.rs)
