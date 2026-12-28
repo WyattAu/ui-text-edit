@@ -109,3 +109,16 @@ storage can be replaced without touching a single caller.
 ## Licence
 
 MIT OR Apache-2.0.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract and examples | `README.md` |
+| Requirements | `REQUIREMENTS.md` |
+| Crate manifest and dependency policy | `Cargo.toml` |
+| Public surface | `src/lib.rs` |
+| Text buffer abstraction | `src/buffer.rs` |
+| Caret, selection, edit model | `src/field.rs` |
+| IME composition semantics | `src/compose.rs` |
+| Accessibility bridge | `src/bridge.rs` |
